@@ -1,0 +1,36 @@
+.main {
+    margin-left: 250px;
+    font-family:Montserrat;
+    font-size:100px;
+    color:aqua;
+    text-shadow:
+    -1px -1px 0 rgb(159, 236, 255),
+     1px -1px 0 rgb(159, 236, 255),
+    -1px  1px 0 rgb(159, 236, 255),
+     1px  1px 0 rgb(159, 236, 255),
+
+    0px -2px 0 rgb(159, 236, 255),
+    0px  2px 0 rgb(159, 236, 255),
+    -2px  0px 0 rgb(159, 236, 255),
+    2px  0px 0 rgb(159, 236, 255);
+}
+body{
+    background: linear-gradient(to right,rgb(255, 255, 255),rgb(174, 237, 255))
+}
+.list{
+    display:flex;
+    gap:30px;
+    font-family: Montserrat;
+    align-items: center;
+    font-size:20px;
+    margin-left:170px;
+}
+.intro{
+    font-family:Montserrat;
+    margin-left:300px;
+    font-size:30px;
+}
+p{
+    font-family:Montserrat;
+    font-size:30px;
+}

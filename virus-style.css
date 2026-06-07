@@ -1,0 +1,21 @@
+.main-text{
+    font-family: Montserrat;
+    margin-left:600px;
+    font-size:70px;
+}
+body{
+    background: linear-gradient(to right,rgb(206, 154, 236),rgb(199, 131, 238));
+}
+.intro{
+    font-family:Montserrat;
+    margin-left:400px;
+}
+.list{
+    display:flex;
+    gap:100px;
+    font-family: Montserrat;
+    align-items: center;
+    font-size:30px;
+    margin-left:120px;
+
+}
